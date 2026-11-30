@@ -653,3 +653,9 @@ The double-escaped fallback-token newline guard was corrected in commit c8253e9.
 - Date: 2026-11-27
 - Status: FAILED; inspect the linked Actions run for the failing step.
 - No secrets or provider response bodies are copied into logs.
+
+
+## Scheduled prediction failure — run 46464888753
+- Date: 2026-11-30
+- Status: FAILED; inspect the linked Actions run for the failing step.
+- No secrets or provider response bodies are copied into logs.
