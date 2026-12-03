@@ -1,7 +1,7 @@
 {
   "status": "failed",
-  "as_of_date": "2026-12-02",
-  "generated_at_utc": "2026-12-01T23:37:49.204738+00:00",
+  "as_of_date": "2026-12-03",
+  "generated_at_utc": "2026-12-03T04:45:11.711823+00:00",
   "error": "This workflow attempt failed before producing a fresh prediction. Check the linked Actions run; an older result was not reused.",
   "workflow_outcome": "failure"
 }\n
