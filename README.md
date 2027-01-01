@@ -546,7 +546,7 @@ A complementary source path is [amcs.fund's monthly archive](https://amcs.fund/m
 
 
 <!-- PHASE3_STATUS_START -->
-**Phase 3 source gate:** BLOCKED — checked 402 candidate expiry dates; official close mismatches >1 point: 1719.
+**Phase 3 source gate:** BLOCKED — checked 402 candidate expiry dates; official close mismatches >1 point: 1739.
 See [source reconciliation report](data/reconciliation/source_reconciliation_report.json) and [Phase 3 plan](docs/PHASE_3_SOURCE_RECONCILIATION.md).
 <!-- PHASE3_STATUS_END -->
 
